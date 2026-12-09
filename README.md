@@ -1,5 +1,11 @@
 # Best Excuse Wins — one-line entry
 
+[![make.fun · u-cukimbekk-best-excuse-wins-ff0b70e9](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-best-excuse-wins-ff0b70e9)
+[![rank](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/exrazor01-creator/u-cukimbekk-best-excuse-wins-ff0b70e9-v2/rank.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-best-excuse-wins-ff0b70e9)
+[![reward](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/exrazor01-creator/u-cukimbekk-best-excuse-wins-ff0b70e9-v2/reward.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-best-excuse-wins-ff0b70e9)
+
+Entered in the [Best Excuse Wins bounty on make.fun](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9).
+
 A tiny pure-stdlib Python program that writes a single excuse for a
 missed deadline to `/output/entry.txt`.
 
